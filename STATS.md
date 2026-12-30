@@ -1,25 +1,25 @@
 # Languages and tooling
 
-Updated 29 December 2026. Counted over my own repositories, Alpha-Stock and FleetBuddy (tools only), forks excluded.
+Updated 30 December 2026. Counted over my own repositories, Alpha-Stock and FleetBuddy (tools only), forks excluded.
 
 ## Languages
 
 | Language | Share |
 | --- | --- |
-| TypeScript | 50.8% |
-| JavaScript | 22.2% |
-| Python | 11.7% |
-| HTML | 8.0% |
-| CSS | 5.6% |
-| C# | 0.9% |
-| Pug | 0.7% |
+| TypeScript | 54.7% |
+| JavaScript | 20.4% |
+| Python | 10.7% |
+| HTML | 7.3% |
+| CSS | 5.5% |
+| C# | 0.8% |
+| Pug | 0.6% |
 | Mermaid | 0.1% |
 
 Not counted: Batchfile, Dockerfile, HLSL, Jupyter Notebook, PowerShell, Procfile, ShaderLab, Shell.
 
 ## Tooling and testing
 
-1,272 test files found.
+1,331 test files found.
 
 ### Testing
 
@@ -37,7 +37,7 @@ Not counted: Batchfile, Dockerfile, HLSL, Jupyter Notebook, PowerShell, Procfile
 | Tool | Repositories |
 | --- | --- |
 | GitHub Actions | 23 |
-| Docker | 13 |
+| Docker | 14 |
 | ESLint | 8 |
 | nodemon | 4 |
 | Swagger | 2 |
@@ -47,12 +47,12 @@ Not counted: Batchfile, Dockerfile, HLSL, Jupyter Notebook, PowerShell, Procfile
 
 | Tool | Repositories |
 | --- | --- |
-| Node.js | 19 |
-| NestJS | 12 |
-| React | 12 |
-| RxJS | 12 |
-| Vite | 12 |
-| Express | 7 |
+| Node.js | 20 |
+| NestJS | 13 |
+| React | 13 |
+| RxJS | 13 |
+| Vite | 13 |
+| Express | 8 |
 | .NET | 5 |
 | Tailwind | 4 |
 | Axios | 3 |
@@ -69,7 +69,7 @@ Not counted: Batchfile, Dockerfile, HLSL, Jupyter Notebook, PowerShell, Procfile
 
 | Tool | Repositories |
 | --- | --- |
-| MySQL | 9 |
+| MySQL | 10 |
 | NumPy | 4 |
 | Pandas | 4 |
 | scikit-learn | 3 |
