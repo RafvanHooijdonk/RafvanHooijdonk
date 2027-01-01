@@ -1,14 +1,14 @@
 # Languages and tooling
 
-Updated 31 December 2026. Counted over my own repositories, Alpha-Stock and FleetBuddy (tools only), forks excluded.
+Updated 01 January 2027. Counted over my own repositories, Alpha-Stock and FleetBuddy (tools only), forks excluded.
 
 ## Languages
 
 | Language | Share |
 | --- | --- |
-| TypeScript | 56.8% |
-| JavaScript | 19.4% |
-| Python | 10.2% |
+| TypeScript | 57.1% |
+| JavaScript | 19.3% |
+| Python | 10.1% |
 | HTML | 6.9% |
 | CSS | 5.2% |
 | C# | 0.7% |
@@ -19,7 +19,7 @@ Not counted: Batchfile, Dockerfile, HLSL, Jupyter Notebook, PowerShell, Procfile
 
 ## Tooling and testing
 
-1,367 test files found.
+1,372 test files found.
 
 ### Testing
 
